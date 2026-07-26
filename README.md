@@ -1,0 +1,3 @@
+## Case Study:
+
+Developed an interactive Power BI dashboard to analyse global food waste across countries, food categories, and time periods. The dataset was cleaned and transformed using Power Query to ensure accurate and consistent reporting. The dashboard tracked key metrics such as Total Waste, Economic Loss, Waste per Person, and Waste Share, while interactive filters enabled users to explore yearly trends. The analysis highlighted food waste distribution by category, household waste patterns, country-wise waste levels, and the economic impact of food waste, helping identify areas for better waste management and informed decision-making.
